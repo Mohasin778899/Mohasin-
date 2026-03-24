@@ -1,0 +1,78 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>MOHASIN TOURNAMENT</title>
+
+<style>
+body {
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    margin:0;
+}
+
+.header-img {
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card {
+    background:#1e293b;
+    padding:15px;
+    margin:10px;
+    border-radius:10px;
+}
+
+.btn {
+    background:green;
+    padding:10px;
+    border:none;
+    color:white;
+}
+
+input {
+    width:100%;
+    margin:5px 0;
+    padding:8px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- 🔥 BR MATCH IMAGE -->
+<img src="<img src="https://your-image-link.jpg" class="header-img">.jpg" class="header-img">
+
+<h2 style="text-align:center;">🏆 BR MATCH TOURNAMENT</h2>
+
+<div class="card">
+<h3>Join BR Match</h3>
+
+<input id="name" placeholder="Name">
+<input id="uid" placeholder="UID">
+<input id="phone" placeholder="Phone">
+<input id="trx" placeholder="Payment TRX ID">
+
+<button class="btn" onclick="join()">Join Now</button>
+</div>
+
+<div class="card">
+<h3>Players</h3>
+<ul id="players"></ul>
+</div>
+
+<script>
+function join(){
+let name = document.getElementById("name").value;
+let uid = document.getElementById("uid").value;
+
+let li = document.createElement("li");
+li.textContent = name + " | UID: " + uid;
+
+document.getElementById("players").appendChild(li);
+}
+</script>
+
+</body>
+</html>
